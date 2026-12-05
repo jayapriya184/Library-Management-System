@@ -1,0 +1,41 @@
+library: library.o add.o exit.o issue.o list.o load.o remove.o return.o save.o search.o show.o update.o
+	cc library.o add.o exit.o issue.o list.o load.o remove.o return.o save.o search.o show.o update.o -o library
+
+library.o: library.c
+	cc -c library.c
+
+add.o: add.c
+	cc -c add.c
+
+exit.o: exit.c
+	cc -c exit.c
+
+issue.o: issue.c
+	cc -c issue.c
+
+list.o: list.c
+	cc -c list.c
+
+load.o: load.c
+	cc -c load.c
+
+remove.o: remove.c
+	cc -c remove.c
+
+return.o: return.c
+	cc -c return.c
+
+save.o: save.c
+	cc -c save.c
+
+search.o: search.c
+	cc -c search.c
+
+show.o: show.c
+	cc -c show.c
+
+update.o: update.c
+	cc -c update.c
+
+clean:
+	rm -f *.o library
